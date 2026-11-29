@@ -1,6 +1,27 @@
 {
-  "matches": [],
-  "updated": "03:18 UTC",
-  "count": 0,
-  "source": "no-live-matches"
+  "matches": [
+    {
+      "sport": "Football",
+      "home": "Everton",
+      "away": "Liverpool",
+      "scoreHome": "0",
+      "scoreAway": "1",
+      "phase": "12'",
+      "event": "EPL",
+      "updated": "12:13 UTC"
+    },
+    {
+      "sport": "Football",
+      "home": "Udinese",
+      "away": "Fiorentina",
+      "scoreHome": "1",
+      "scoreAway": "0",
+      "phase": "42'",
+      "event": "Serie A",
+      "updated": "12:13 UTC"
+    }
+  ],
+  "updated": "12:13 UTC",
+  "count": 2,
+  "source": "live"
 }
