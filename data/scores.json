@@ -1,6 +1,37 @@
 {
-  "matches": [],
-  "updated": "07:57 UTC",
-  "count": 0,
-  "source": "no-live-matches"
+  "matches": [
+    {
+      "sport": "Football",
+      "home": "Man Utd",
+      "away": "Coventry",
+      "scoreHome": "2",
+      "scoreAway": "0",
+      "phase": "19'",
+      "event": "EPL",
+      "updated": "16:56 UTC"
+    },
+    {
+      "sport": "Football",
+      "home": "Rayo",
+      "away": "Levante",
+      "scoreHome": "2",
+      "scoreAway": "1",
+      "phase": "83'",
+      "event": "La Liga",
+      "updated": "16:56 UTC"
+    },
+    {
+      "sport": "Football",
+      "home": "Lille",
+      "away": "Auxerre",
+      "scoreHome": "0",
+      "scoreAway": "1",
+      "phase": "41'",
+      "event": "Ligue 1",
+      "updated": "16:56 UTC"
+    }
+  ],
+  "updated": "16:56 UTC",
+  "count": 3,
+  "source": "live"
 }
