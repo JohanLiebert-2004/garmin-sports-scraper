@@ -1,47 +1,6 @@
 {
-  "matches": [
-    {
-      "sport": "Football",
-      "home": "Elche",
-      "away": "Sevilla",
-      "scoreHome": "0",
-      "scoreAway": "0",
-      "phase": "8'",
-      "event": "La Liga",
-      "updated": "20:11 UTC"
-    },
-    {
-      "sport": "Football",
-      "home": "Hamburg",
-      "away": "Schalke",
-      "scoreHome": "0",
-      "scoreAway": "2",
-      "phase": "42'",
-      "event": "Bundesliga",
-      "updated": "20:11 UTC"
-    },
-    {
-      "sport": "Football",
-      "home": "Udinese",
-      "away": "Frosinone",
-      "scoreHome": "0",
-      "scoreAway": "2",
-      "phase": "25'",
-      "event": "Serie A",
-      "updated": "20:11 UTC"
-    },
-    {
-      "sport": "Football",
-      "home": "Auxerre",
-      "away": "Toulouse",
-      "scoreHome": "0",
-      "scoreAway": "0",
-      "phase": "26'",
-      "event": "Ligue 1",
-      "updated": "20:11 UTC"
-    }
-  ],
-  "updated": "20:11 UTC",
-  "count": 4,
-  "source": "live"
+  "matches": [],
+  "updated": "10:32 UTC",
+  "count": 0,
+  "source": "no-live-matches"
 }
