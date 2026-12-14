@@ -1,27 +1,6 @@
 {
-  "matches": [
-    {
-      "sport": "Football",
-      "home": "Deportivo",
-      "away": "Athletic",
-      "scoreHome": "1",
-      "scoreAway": "0",
-      "phase": "45'+2'",
-      "event": "La Liga",
-      "updated": "16:05 UTC"
-    },
-    {
-      "sport": "Football",
-      "home": "Mainz",
-      "away": "Freiburg",
-      "scoreHome": "1",
-      "scoreAway": "2",
-      "phase": "77'",
-      "event": "Bundesliga",
-      "updated": "16:05 UTC"
-    }
-  ],
-  "updated": "16:05 UTC",
-  "count": 2,
-  "source": "live"
+  "matches": [],
+  "updated": "06:22 UTC",
+  "count": 0,
+  "source": "no-live-matches"
 }
