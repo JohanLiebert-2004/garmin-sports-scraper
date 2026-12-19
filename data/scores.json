@@ -1,27 +1,6 @@
 {
-  "matches": [
-    {
-      "sport": "Football",
-      "home": "Barcelona",
-      "away": "Real Sociedad",
-      "scoreHome": "2",
-      "scoreAway": "0",
-      "phase": "24'",
-      "event": "La Liga",
-      "updated": "20:28 UTC"
-    },
-    {
-      "sport": "Football",
-      "home": "AS Roma",
-      "away": "Juventus",
-      "scoreHome": "0",
-      "scoreAway": "2",
-      "phase": "43'",
-      "event": "Serie A",
-      "updated": "20:28 UTC"
-    }
-  ],
-  "updated": "20:28 UTC",
-  "count": 2,
-  "source": "live"
+  "matches": [],
+  "updated": "23:21 UTC",
+  "count": 0,
+  "source": "no-live-matches"
 }
