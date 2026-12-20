@@ -1,6 +1,57 @@
 {
-  "matches": [],
-  "updated": "07:56 UTC",
-  "count": 0,
-  "source": "no-live-matches"
+  "matches": [
+    {
+      "sport": "Football",
+      "home": "Brighton",
+      "away": "Ipswich",
+      "scoreHome": "0",
+      "scoreAway": "0",
+      "phase": "7'",
+      "event": "EPL",
+      "updated": "14:07 UTC"
+    },
+    {
+      "sport": "Football",
+      "home": "Nottm Forest",
+      "away": "Everton",
+      "scoreHome": "0",
+      "scoreAway": "0",
+      "phase": "7'",
+      "event": "EPL",
+      "updated": "14:07 UTC"
+    },
+    {
+      "sport": "Football",
+      "home": "Sunderland",
+      "away": "C Palace",
+      "scoreHome": "0",
+      "scoreAway": "0",
+      "phase": "7'",
+      "event": "EPL",
+      "updated": "14:07 UTC"
+    },
+    {
+      "sport": "Football",
+      "home": "Rayo",
+      "away": "M\u00e1laga",
+      "scoreHome": "1",
+      "scoreAway": "1",
+      "phase": "46'",
+      "event": "La Liga",
+      "updated": "14:07 UTC"
+    },
+    {
+      "sport": "Football",
+      "home": "Torino",
+      "away": "Cagliari",
+      "scoreHome": "0",
+      "scoreAway": "0",
+      "phase": "6'",
+      "event": "Serie A",
+      "updated": "14:07 UTC"
+    }
+  ],
+  "updated": "14:07 UTC",
+  "count": 5,
+  "source": "live"
 }
