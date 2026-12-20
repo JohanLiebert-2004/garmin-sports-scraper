@@ -2,56 +2,16 @@
   "matches": [
     {
       "sport": "Football",
-      "home": "Arsenal",
-      "away": "Man Utd",
-      "scoreHome": "3",
-      "scoreAway": "2",
+      "home": "Deportivo",
+      "away": "Real Madrid",
+      "scoreHome": "0",
+      "scoreAway": "3",
       "phase": "88'",
-      "event": "EPL",
-      "updated": "18:18 UTC"
-    },
-    {
-      "sport": "Football",
-      "home": "Alav\u00e9s",
-      "away": "Elche",
-      "scoreHome": "0",
-      "scoreAway": "0",
-      "phase": "45'+2'",
       "event": "La Liga",
-      "updated": "18:18 UTC"
-    },
-    {
-      "sport": "Football",
-      "home": "Getafe",
-      "away": "Levante",
-      "scoreHome": "0",
-      "scoreAway": "0",
-      "phase": "45'+1'",
-      "event": "La Liga",
-      "updated": "18:18 UTC"
-    },
-    {
-      "sport": "Football",
-      "home": "Union Berlin",
-      "away": "Hoffenheim",
-      "scoreHome": "1",
-      "scoreAway": "4",
-      "phase": "89'",
-      "event": "Bundesliga",
-      "updated": "18:18 UTC"
-    },
-    {
-      "sport": "Football",
-      "home": "Genoa",
-      "away": "Udinese",
-      "scoreHome": "0",
-      "scoreAway": "0",
-      "phase": "61'",
-      "event": "Serie A",
-      "updated": "18:18 UTC"
+      "updated": "21:46 UTC"
     }
   ],
-  "updated": "18:18 UTC",
-  "count": 5,
+  "updated": "21:46 UTC",
+  "count": 1,
   "source": "live"
 }
