@@ -1,17 +1,6 @@
 {
-  "matches": [
-    {
-      "sport": "Football",
-      "home": "Hull",
-      "away": "Liverpool",
-      "scoreHome": "0",
-      "scoreAway": "1",
-      "phase": "45'+3'",
-      "event": "EPL",
-      "updated": "18:23 UTC"
-    }
-  ],
-  "updated": "18:23 UTC",
-  "count": 1,
-  "source": "live"
+  "matches": [],
+  "updated": "22:13 UTC",
+  "count": 0,
+  "source": "no-live-matches"
 }
