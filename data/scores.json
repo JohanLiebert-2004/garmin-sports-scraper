@@ -1,6 +1,17 @@
 {
-  "matches": [],
-  "updated": "07:44 UTC",
-  "count": 0,
-  "source": "no-live-matches"
+  "matches": [
+    {
+      "sport": "Football",
+      "home": "Coventry",
+      "away": "Chelsea",
+      "scoreHome": "0",
+      "scoreAway": "1",
+      "phase": "45'+2'",
+      "event": "EPL",
+      "updated": "14:50 UTC"
+    }
+  ],
+  "updated": "14:50 UTC",
+  "count": 1,
+  "source": "live"
 }
