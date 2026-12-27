@@ -1,17 +1,6 @@
 {
-  "matches": [
-    {
-      "sport": "Football",
-      "home": "C Palace",
-      "away": "Arsenal",
-      "scoreHome": "0",
-      "scoreAway": "0",
-      "phase": "14'",
-      "event": "EPL",
-      "updated": "19:14 UTC"
-    }
-  ],
-  "updated": "19:14 UTC",
-  "count": 1,
-  "source": "live"
+  "matches": [],
+  "updated": "22:55 UTC",
+  "count": 0,
+  "source": "no-live-matches"
 }
